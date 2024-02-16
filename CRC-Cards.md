@@ -123,6 +123,7 @@
 * Organizer
 * Attendee
 * Admin
+* Notification Manager
 
 </td>
 </tr>
