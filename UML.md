@@ -3,5 +3,4 @@ Halfway Checkpoint:
 
 
 Final Checkpoint:
-
-![View (1)](https://github.com/CMPUT301-W-2024/QRazy-scanner/assets/93351028/aaa4659e-8c9b-43c4-b65b-58068523fdb6)
+![View (2)](https://github.com/CMPUT301-W-2024/QRazy-scanner/assets/93351028/616f0513-1e9b-4574-845f-4c7867eff545)
