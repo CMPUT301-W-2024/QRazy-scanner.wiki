@@ -9,5 +9,6 @@ Halfway Checkpoint Interface:
 ![Untitled](https://github.com/CMPUT301-W-2024/QRazy-scanner/assets/112894091/284bd992-c3ac-4157-a4a8-ecd913b2b867)
 
 Final Checkpoint Interface:
-![Group 1](https://github.com/CMPUT301-W-2024/QRazy-scanner/assets/136150146/138fdea1-2f79-4951-b92c-b518a116c202)
+
+![Group 1](https://github.com/CMPUT301-W-2024/QRazy-scanner/assets/93351028/bcc8d0f2-056a-4a17-9b64-d47cdaa1d89f)
 
